@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Shop Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Tech &amp; Desk Store</h1>
+      <p class="subtitle">Free delivery on orders above ₹1,500</p>
+    </header>
+
+    <main class="layout">
+      <!-- Product Catalogue -->
+      <section>
+        <h2 class="section-title">Products</h2>
+        <div id="catalogue" class="catalogue-grid"></div>
+      </section>
+
+      <!-- Shopping Cart -->
+      <aside class="cart-panel">
+        <h2>Your Cart</h2>
+        <div id="cart-container"></div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Step 7: Checkout Preview Dialog -->
+  <dialog id="checkout-dialog">
+    <h2>Order Preview</h2>
+    <div class="demo-banner">
+      <strong>Demonstration Only:</strong> No payment will be processed and no order will be placed.
+    </div>
+    <div id="dialog-content"></div>
+    <div class="dialog-actions">
+      <button id="close-dialog" class="btn-qty dialog-btn">Close</button>
+      <button id="confirm-demo" class="btn-primary dialog-btn">Complete Demo</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
